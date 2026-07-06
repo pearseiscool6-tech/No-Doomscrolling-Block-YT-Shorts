@@ -1,0 +1,9 @@
+/* Hide navigation arrow buttons on the YouTube Shorts desktop interface */
+#navigation-button-up,
+#navigation-button-down,
+.shorts-navigation-button,
+ytd-shorts [id*="navigation-button"] {
+    display: none !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+}

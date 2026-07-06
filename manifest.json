@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Shorts Doomscroll Blocker",
+  "version": "1.0",
+  "description": "Blocks vertical scrolling, swiping, and navigation buttons on YouTube Shorts to prevent doomscrolling.",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
